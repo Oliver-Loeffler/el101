@@ -1,11 +1,11 @@
-# el101, Expression Language Evaluator for Apache NiFi®
+# el101 ![${}](docs/el101_64x64.png) , Expression Language Evaluator for Apache NiFi®
 
 el101 is a web tool for trying out and debugging the
 [Apache NiFi Expression Language](https://nifi.apache.org/docs/nifi-docs/html/expression-language-guide.html)
 without running a NiFi instance. Enter some Flow File attributes and parameters, write an expression, and see the
 result right away.
 
-https://el101.dev
+![el101](docs/el101_32x32.png) https://el101.dev
 
 ![el101 evaluating a chain of prepend and append calls](docs/el101-public.png)
 
